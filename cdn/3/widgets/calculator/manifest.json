@@ -1,0 +1,20 @@
+{
+  "name": "calculator",
+  "label": "Calculator",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.18.0",
+  "author": "You",
+  "description": "A simple in-panel calculator widget.",
+  "translatedLocales": [
+    "en"
+  ],
+  "properties": {
+    "hasConfig": false,
+    "hasSettingPage": false
+  },
+  "defaultSize": {
+    "width": 140,
+    "height": 200
+  }
+}
